@@ -5,7 +5,6 @@ I design and build large-scale enterprise infrastructure. Over the last two deca
 Right now I'm translating that enterprise virtualization and capacity-planning background into AI infrastructure—focusing on Kubernetes GPU orchestration, LLM inference serving, observability, and how high-throughput networking and storage behave under AI workloads.
 
 #### Current Focus
-- **ai-infra-lab** *(in progress)* — Infrastructure-as-code, Kubernetes + NVIDIA GPU Operator setups, vLLM inference benchmarks, and architecture notes mapping traditional virtualization concepts to AI clusters.
 - **Core stack:** Linux, Kubernetes, Terraform, Ansible, Prometheus/Grafana, DCGM, vLLM.
 
 #### Enterprise Background
